@@ -27,11 +27,10 @@ network:
     - github.com
 safe-outputs:
   create-pull-request:
-    title-prefix: "[github-info] "
+    title-prefix: "[mona] "
     base-branch: main
-    allowed-files:
-      - site/content/github-info.md
-    draft: false
+    draft: true
+    fallback-as-issue: false
 ---
 
 # Update GitHub Info
@@ -42,8 +41,8 @@ existing page structure and tone.
 
 Fetch both official sources:
 
-- https://github.blog/latest/
-- https://github.blog/changelog/
+- <https://github.blog/latest/>
+- <https://github.blog/changelog/>
 
 Use only claims supported by those pages and their linked official articles.
 Select at most three recent items that add practical GitHub guidance for
